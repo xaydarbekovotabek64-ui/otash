@@ -1,0 +1,32 @@
+.blok{
+    width: 1500px;
+    height: 1500px;
+    background-color: black;
+text-align: center;
+    border-radius: 10px;
+}
+h1{
+    height: 50px;
+    width: 1500px;
+    background-color: bisque;
+    text-align: center;
+}
+span{
+    color: #fff200;
+    text-align: center;
+    font-size: 30px;
+}
+input {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid black;
+  margin-bottom: 15px;
+  
+}
+.div-sentr{
+    height: 300px;
+    width: 1500px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 10px;
+    text-align: center;
+}
